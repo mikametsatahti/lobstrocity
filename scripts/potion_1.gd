@@ -3,10 +3,10 @@ extends CharacterBody2D
 var dragging = false 
 var startPos = Vector2(0,0)
 var startPeili = Vector2(0,0)
-var Eye = 1
-var Sea = 1
-var Heart = -2
-var Magic = -2
+var Eye = 0
+var Sea = 4
+var Heart = 0
+var Magic = -3
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

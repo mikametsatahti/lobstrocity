@@ -7,6 +7,21 @@
 [ext_resource type="Texture2D" uid="uid://cfokqmjacavor" path="res://graphics/PH_pullo.png" id="2_pnax1"]
 [ext_resource type="Texture2D" uid="uid://c22xfshat04q3" path="res://Väliaikaista grafiikkaa/hehehehaa.png" id="3_daaqq"]
 [ext_resource type="Script" uid="uid://b4pnrmei3obdx" path="res://scripts/tooltip.gd" id="4_1ixsw"]
+[ext_resource type="Texture2D" uid="uid://chjbwfg3r07lr" path="res://graphics/Pullot/Pullo_3_täys.png" id="5_se7w8"]
+[ext_resource type="Script" uid="uid://pq6j1ho8vce7" path="res://rapuuuuu.gd" id="8_o57ex"]
+[ext_resource type="Texture2D" uid="uid://5ayic5fy1esq" path="res://graphics/Rapu_iso_oikea.png" id="8_r04bg"]
+[ext_resource type="Script" uid="uid://dgfl65blcqpeg" path="res://potion_2.gd" id="9_b34ht"]
+[ext_resource type="Texture2D" uid="uid://drcsbonyj6mwm" path="res://graphics/Pullot/Pullo_1_täys.png" id="9_dxtoa"]
+[ext_resource type="Texture2D" uid="uid://nnu0obd4ykdi" path="res://graphics/Pullot/Pullo_5_täys.png" id="10_b34ht"]
+[ext_resource type="Script" uid="uid://e8fvb1pg8m5b" path="res://potion_3.gd" id="11_b34ht"]
+[ext_resource type="Script" uid="uid://c1jrvwxjyx24p" path="res://potion_5.gd" id="13_2tux8"]
+[ext_resource type="Script" uid="uid://duda47wrhu1vi" path="res://potion_4.gd" id="13_27f0b"]
+[ext_resource type="Texture2D" uid="uid://daueoye8k0lht" path="res://graphics/Pullot/Pullo_2_täys.png" id="14_rf1ri"]
+[ext_resource type="Texture2D" uid="uid://daj1rd2857umr" path="res://graphics/Pullot/Pullo_4_täys.png" id="14_x3qrg"]
+[ext_resource type="Texture2D" uid="uid://b2q7uquxipq23" path="res://graphics/Pullot/Pullo_4_tyhj.png" id="15_2tux8"]
+[ext_resource type="Texture2D" uid="uid://da0l0xphwk6eg" path="res://graphics/Pullot/Pullo_1_tyhj.png" id="15_rf1ri"]
+[ext_resource type="Script" uid="uid://dllch0hhf3743" path="res://potion_6.gd" id="19_xmojw"]
+[ext_resource type="Texture2D" uid="uid://bf15aftao6u2x" path="res://graphics/Pullot/Pullo_5_tyhj.png" id="20_e16t7"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_y26ho"]
 radius = 123.03658
@@ -14,6 +29,18 @@ radius = 123.03658
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_vif43"]
 radius = 28.0
 height = 100.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pfl3k"]
+radius = 110.0
+height = 320.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_5nnjy"]
+radius = 39.0
+height = 120.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jh4s5"]
+radius = 24.0
+height = 80.0
 
 [sub_resource type="LabelSettings" id="LabelSettings_o57ex"]
 font_size = 32
@@ -51,8 +78,9 @@ script = ExtResource("1_8kc51")
 shape = SubResource("CapsuleShape2D_vif43")
 
 [node name="Taikajuoma" type="Sprite2D" parent="Pullot/Potion1/Siirtopullo" unique_id=1838902081]
-scale = Vector2(0.4, 0.4)
-texture = ExtResource("2_pnax1")
+position = Vector2(1.4999962, -43.499996)
+scale = Vector2(0.406, 0.406)
+texture = ExtResource("5_se7w8")
 
 [node name="Nappi" type="Button" parent="Pullot/Potion1/Siirtopullo" unique_id=974244342]
 self_modulate = Color(1, 1, 1, 0)
@@ -63,6 +91,7 @@ offset_bottom = 51.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Tooltip" type="Sprite2D" parent="Pullot/Potion1" unique_id=285531769]
+visible = false
 position = Vector2(-106.99999, -83.99999)
 scale = Vector2(0.12, 0.12)
 texture = ExtResource("3_daaqq")
@@ -75,14 +104,15 @@ texture = ExtResource("2_pnax1")
 
 [node name="Potion2" type="CharacterBody2D" parent="Pullot" unique_id=1670669974]
 position = Vector2(939, 220)
-script = ExtResource("1_8kc51")
+script = ExtResource("9_b34ht")
 
 [node name="Siirtopullo" type="CollisionShape2D" parent="Pullot/Potion2" unique_id=475318035]
 shape = SubResource("CapsuleShape2D_vif43")
 
 [node name="Taikajuoma" type="Sprite2D" parent="Pullot/Potion2/Siirtopullo" unique_id=1016101100]
-scale = Vector2(0.4, 0.4)
-texture = ExtResource("2_pnax1")
+position = Vector2(0.9999943, -16.999994)
+scale = Vector2(0.31399998, 0.31399998)
+texture = ExtResource("9_dxtoa")
 
 [node name="Nappi" type="Button" parent="Pullot/Potion2/Siirtopullo" unique_id=2071060392]
 self_modulate = Color(1, 1, 1, 0)
@@ -93,6 +123,7 @@ offset_bottom = 51.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Tooltip" type="Sprite2D" parent="Pullot/Potion2" unique_id=610379068]
+visible = false
 position = Vector2(-106.99999, -83.99999)
 scale = Vector2(0.12, 0.12)
 texture = ExtResource("3_daaqq")
@@ -104,15 +135,16 @@ scale = Vector2(0.4, 0.4)
 texture = ExtResource("2_pnax1")
 
 [node name="Potion3" type="CharacterBody2D" parent="Pullot" unique_id=653365830]
-position = Vector2(1096, 415)
-script = ExtResource("1_8kc51")
+position = Vector2(1088, 216)
+script = ExtResource("11_b34ht")
 
 [node name="Siirtopullo" type="CollisionShape2D" parent="Pullot/Potion3" unique_id=341134104]
 shape = SubResource("CapsuleShape2D_vif43")
 
 [node name="Taikajuoma" type="Sprite2D" parent="Pullot/Potion3/Siirtopullo" unique_id=14322344]
-scale = Vector2(0.4, 0.4)
-texture = ExtResource("2_pnax1")
+position = Vector2(-1, -21.00003)
+scale = Vector2(0.32000002, 0.32000002)
+texture = ExtResource("10_b34ht")
 
 [node name="Nappi" type="Button" parent="Pullot/Potion3/Siirtopullo" unique_id=624386390]
 self_modulate = Color(1, 1, 1, 0)
@@ -129,51 +161,135 @@ texture = ExtResource("3_daaqq")
 script = ExtResource("4_1ixsw")
 
 [node name="Peilipullo" type="Sprite2D" parent="Pullot/Potion3" unique_id=142249062]
-position = Vector2(-350.99997, 0)
+position = Vector2(-942.00006, -14.999999)
 scale = Vector2(0.4, 0.4)
 texture = ExtResource("2_pnax1")
 
+[node name="Potion4" type="CharacterBody2D" parent="Pullot" unique_id=919164222]
+position = Vector2(790, 424)
+scale = Vector2(0.4, 0.4)
+script = ExtResource("13_27f0b")
+
+[node name="Siirtopullo" type="CollisionShape2D" parent="Pullot/Potion4" unique_id=1688401160]
+position = Vector2(-2.5000308, 5)
+shape = SubResource("CapsuleShape2D_pfl3k")
+
+[node name="Taikajuoma" type="Sprite2D" parent="Pullot/Potion4/Siirtopullo" unique_id=800686701]
+position = Vector2(-1.25, -121.24994)
+scale = Vector2(0.9949998, 0.9949998)
+texture = ExtResource("14_x3qrg")
+
+[node name="Nappi" type="Button" parent="Pullot/Potion4/Siirtopullo" unique_id=1075439821]
+self_modulate = Color(1.0000322, 1.0039686, 1.0000322, 0)
+offset_left = -102.5
+offset_top = -112.5
+offset_right = 112.5
+offset_bottom = 102.5
+metadata/_edit_use_anchors_ = true
+
+[node name="Peilipullo" type="Sprite2D" parent="Pullot/Potion4" unique_id=90732980]
+position = Vector2(-882.49994, -117.49997)
+texture = ExtResource("15_2tux8")
+
+[node name="Potion 5" type="CharacterBody2D" parent="Pullot" unique_id=855277259]
+position = Vector2(937, 417)
+script = ExtResource("13_2tux8")
+
+[node name="Siirtopullo" type="CollisionShape2D" parent="Pullot/Potion 5" unique_id=1584485663]
+position = Vector2(0, 1)
+shape = SubResource("CapsuleShape2D_5nnjy")
+
+[node name="Taikajuoma" type="Sprite2D" parent="Pullot/Potion 5/Siirtopullo" unique_id=381695470]
+position = Vector2(1.000021, -36.999992)
+scale = Vector2(0.38300008, 0.38300008)
+texture = ExtResource("14_rf1ri")
+
+[node name="Nappi" type="Button" parent="Pullot/Potion 5/Siirtopullo" unique_id=253374408]
+self_modulate = Color(1, 1, 1, 0)
+offset_left = -35.0
+offset_top = -26.0
+offset_right = 38.0
+offset_bottom = 47.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Peilipullo" type="Sprite2D" parent="Pullot/Potion 5" unique_id=18751742]
+position = Vector2(-683, -3)
+scale = Vector2(0.27199998, 0.27199998)
+texture = ExtResource("15_rf1ri")
+
+[node name="Potion 6" type="CharacterBody2D" parent="Pullot" unique_id=275698346]
+position = Vector2(1083, 435)
+script = ExtResource("19_xmojw")
+
+[node name="Siirtopullo" type="CollisionShape2D" parent="Pullot/Potion 6" unique_id=1551461188]
+shape = SubResource("CapsuleShape2D_jh4s5")
+
+[node name="Taikajuoma" type="Sprite2D" parent="Pullot/Potion 6/Siirtopullo" unique_id=1335116402]
+position = Vector2(-5.722046e-06, -21.999994)
+scale = Vector2(0.23999998, 0.23999998)
+texture = ExtResource("9_dxtoa")
+
+[node name="Button" type="Button" parent="Pullot/Potion 6/Siirtopullo" unique_id=50853893]
+self_modulate = Color(1, 1, 1, 0)
+offset_left = -34.0
+offset_top = -36.0
+offset_right = 34.0
+offset_bottom = 32.0
+
+[node name="Peilipullo" type="Sprite2D" parent="Pullot/Potion 6" unique_id=101689247]
+position = Vector2(-929, -10)
+scale = Vector2(0.218, 0.218)
+texture = ExtResource("20_e16t7")
+
 [node name="Node2D" type="Node2D" parent="." unique_id=391037720]
+position = Vector2(937, 417)
 
 [node name="Eye_label" type="Label" parent="Node2D" unique_id=729079699]
 unique_name_in_owner = true
-offset_left = 74.0
-offset_top = 548.0
-offset_right = 114.0
-offset_bottom = 571.0
+offset_left = -917.0
+offset_top = 168.0
+offset_right = -877.0
+offset_bottom = 213.0
 label_settings = SubResource("LabelSettings_o57ex")
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Sea_label" type="Label" parent="Node2D" unique_id=260773864]
 unique_name_in_owner = true
-offset_left = 222.0
-offset_top = 531.0
-offset_right = 262.0
-offset_bottom = 554.0
+offset_left = -800.0
+offset_top = 168.0
+offset_right = -760.0
+offset_bottom = 213.0
 label_settings = SubResource("LabelSettings_o57ex")
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Heart_label" type="Label" parent="Node2D" unique_id=1588175349]
 unique_name_in_owner = true
-offset_left = 93.0
-offset_top = 602.0
-offset_right = 133.0
-offset_bottom = 625.0
+offset_left = -667.0
+offset_top = 167.0
+offset_right = -627.0
+offset_bottom = 212.0
 label_settings = SubResource("LabelSettings_o57ex")
 horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="Magic_label" type="Label" parent="Node2D" unique_id=1506414365]
 unique_name_in_owner = true
-offset_left = 206.0
-offset_top = 572.0
-offset_right = 246.0
-offset_bottom = 595.0
+offset_left = -539.0
+offset_top = 175.0
+offset_right = -499.0
+offset_bottom = 220.0
 label_settings = SubResource("LabelSettings_o57ex")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Rapuuuuu" type="Sprite2D" parent="Node2D" unique_id=836424558]
+visible = false
+position = Vector2(768.00006, -101)
+scale = Vector2(0.222, 0.222)
+texture = ExtResource("8_r04bg")
+script = ExtResource("8_o57ex")
 
 [connection signal="body_entered" from="Pata" to="Pata" method="_on_body_entered"]
 [connection signal="button_down" from="Pullot/Potion1/Siirtopullo/Nappi" to="Pullot/Potion1" method="_on_nappi_button_down"]
@@ -188,3 +304,9 @@ vertical_alignment = 1
 [connection signal="button_up" from="Pullot/Potion3/Siirtopullo/Nappi" to="Pullot/Potion3" method="_on_nappi_button_up"]
 [connection signal="mouse_entered" from="Pullot/Potion3/Siirtopullo/Nappi" to="Pullot/Potion3/Tooltip" method="_on_nappi_mouse_entered"]
 [connection signal="mouse_exited" from="Pullot/Potion3/Siirtopullo/Nappi" to="Pullot/Potion3/Tooltip" method="_on_nappi_mouse_exited"]
+[connection signal="button_down" from="Pullot/Potion4/Siirtopullo/Nappi" to="Pullot/Potion4" method="_on_nappi_button_down"]
+[connection signal="button_up" from="Pullot/Potion4/Siirtopullo/Nappi" to="Pullot/Potion4" method="_on_nappi_button_up"]
+[connection signal="button_down" from="Pullot/Potion 5/Siirtopullo/Nappi" to="Pullot/Potion 5" method="_on_nappi_button_down"]
+[connection signal="button_up" from="Pullot/Potion 5/Siirtopullo/Nappi" to="Pullot/Potion 5" method="_on_nappi_button_up"]
+[connection signal="button_down" from="Pullot/Potion 6/Siirtopullo/Button" to="Pullot/Potion 6" method="_on_button_button_down"]
+[connection signal="button_up" from="Pullot/Potion 6/Siirtopullo/Button" to="Pullot/Potion 6" method="_on_button_button_up"]

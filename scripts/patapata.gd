@@ -1,10 +1,10 @@
 extends Area2D
 
 # INITIAL SCORE
-var Eye = -2
-var Sea = 4
-var Heart = 0
-var Magic = 3
+var Eye = -3
+var Sea = -4
+var Heart = 2
+var Magic = 4
 
 # Write the initial stats on the scoreboard
 func _ready() -> void:
